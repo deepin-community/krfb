@@ -45,7 +45,7 @@ Build-Depends: debhelper-compat (= 13),
                qt6-base-dev (>= 6.5.0~),
                qt6-base-private-dev (>= 6.3.0~),
                qt6-wayland-dev (>= 6.3.0~) [linux-any],
-               qt6-wayland-dev-tools (>= 6.3.0~) [linux-any],
+               qt6-base-dev-tools (>= 6.10.2~) [linux-any] | qt6-wayland-dev-tools (>= 6.3.0~) [linux-any],
 Standards-Version: 4.7.2
 Homepage: https://apps.kde.org/krfb/
 Vcs-Browser: https://salsa.debian.org/qt-kde-team/kde/krfb
